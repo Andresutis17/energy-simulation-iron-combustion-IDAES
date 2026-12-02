@@ -2,7 +2,7 @@
   "reactor": "dry",
   "scale": "lab",
   "term": "optimal",
-  "source": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code_operating_analysis\\Reliable_models\\Lab\\Dry_Oxidation_Reactor_Lab.py",
+  "source": "Dry_Oxidation_Reactor_Lab.py",
   "particle_dia": 0.00028000000000000003,
   "dp_mm": 0.28,
   "dp_path": "warm_ladder",

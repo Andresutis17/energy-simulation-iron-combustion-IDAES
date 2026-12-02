@@ -21,6 +21,6 @@
   "dp_mm": 0.28,
   "dp_path": "warm_replug_from_1.5e-3",
   "valid": true,
-  "source": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code\\Reliable_models\\Industrial\\Dry_Oxidation_Reactor.py",
+  "source": "Dry_Oxidation_Reactor.py",
   "particle_dia": 0.00028000000000000003
 }

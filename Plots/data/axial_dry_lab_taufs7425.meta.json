@@ -67,7 +67,7 @@
   "tau_scale": 0.7425,
   "Tg_in": 600.0,
   "Ts_in": 1073.0,
-  "source": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code_operating_analysis\\Reliable_models\\Lab\\Dry_Oxidation_Reactor_Lab.py",
+  "source": "Dry_Oxidation_Reactor_Lab.py",
   "valid": false,
   "particle_dia": 0.00028000000000000003,
   "dp_path": "walk_from_anchor",

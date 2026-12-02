@@ -69,7 +69,7 @@
   "dp_mm": 0.28,
   "dp_path": "warm_replug_from_1.5e-3",
   "valid": true,
-  "source": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code_operating_analysis\\Reliable_models\\Lab\\Reduction_Reactor_Lab.py",
+  "source": "Reduction_Reactor_Lab.py",
   "particle_dia": 0.00028000000000000003,
   "gas_T": 1050.0,
   "solid_T": 1173.9,

@@ -75,7 +75,7 @@
   "valid": true,
   "solve_time_s": 213.1387110000942,
   "returncode": 0,
-  "log_path": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code_operating_analysis\\Plots\\data\\logs\\dryT_anchor_Tg_600.log",
+  "log_path": "dryT_anchor_Tg_600.log",
   "termination_condition": "optimal",
   "validation_issues": "",
   "validation_ok": true,
@@ -89,7 +89,7 @@
   "valid": false,
   "solve_time_s": 3600.1061562001705,
   "returncode": -1,
-  "log_path": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code_operating_analysis\\Plots\\data\\logs\\dryT_Tp_900_n40.log",
+  "log_path": "dryT_Tp_900_n40.log",
   "term": "TIMEOUT"
  },
  {

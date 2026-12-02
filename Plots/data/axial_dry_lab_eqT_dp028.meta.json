@@ -24,7 +24,7 @@
   "delta_max": 0.8329474431533387,
   "err": 0.0005306867757880225,
   "valid": true,
-  "source": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code\\Reliable_models\\Lab\\Dry_Oxidation_Reactor_Lab.py",
+  "source": "Dry_Oxidation_Reactor_Lab.py",
   "gas_T": 1073.0,
   "solid_T": 1073.0
 }

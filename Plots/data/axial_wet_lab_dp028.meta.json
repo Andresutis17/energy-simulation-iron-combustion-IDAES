@@ -21,7 +21,7 @@
   "dp_mm": 0.28,
   "dp_path": "cold_dp028",
   "valid": true,
-  "source": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code\\Reliable_models\\Lab\\Wet_Oxidation_Reactor_Lab.py",
+  "source": "Wet_Oxidation_Reactor_Lab.py",
   "particle_dia": 0.00028000000000000003,
   "gas_T": 1050.0,
   "solid_T": 1173.9

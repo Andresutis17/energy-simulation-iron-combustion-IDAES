@@ -49,7 +49,7 @@
   "validation_issues": "",
   "solve_time_s": "135.8838756000623",
   "returncode": "0",
-  "log_path": "C:\\Users\\habbo\\OneDrive\\Desktop\\Tesis_Code_operating_analysis\\Plots\\data\\logs\\op_reduction_lambda_H2_3.log",
+  "log_path": "op_reduction_lambda_H2_3.log",
   "termination_condition": "optimal",
   "reactor": "reduction",
   "knob": "tau_scale",

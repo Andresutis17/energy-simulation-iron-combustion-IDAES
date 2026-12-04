@@ -10,7 +10,7 @@ import os
 
 # Paths
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(os.path.dirname(HERE))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 DATA = os.path.join(os.path.dirname(HERE), "data")
 FIGS = os.path.join(os.path.dirname(HERE), "Figs")
 MODELS = os.path.join(REPO, "Reliable_models")

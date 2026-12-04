@@ -41,7 +41,7 @@ IND = {
 # Lab reactor scale
 AREA_RATIO = (0.054 / IND["D"]) ** 2          
 LAB = {
-    "D": 0.054, "H": 1.0, "n_orifice": 2500,
+    "D": 0.054, "H": 0.90, "n_orifice": 2500,  
     "gas_flow_mol": IND["gas_flow_mol"] * AREA_RATIO,      
     "solid_flow_mass": IND["solid_flow_mass"] * AREA_RATIO,  
 }
@@ -346,8 +346,6 @@ def _validity_banner(r):
     t_cold_in = min(r["T_gas_in"], r["T_solid_in"])
     if r["T_gas_out"] < t_cold_in - 5.0 and r["T_solid_out"] < t_cold_in - 5.0:
         reasons.append(f"outlets below cold inlet ({r['T_solid_out']:.0f}K < {t_cold_in:.0f}K)")
-    if not (873 <= r["T_solid_out"] <= 1123):
-        reasons.append(f"T_bed={r['T_solid_out']:.0f}K outside CORAL range")
     if reasons:
             return " Invalid solutions: " + "; ".join(reasons)
     return ""

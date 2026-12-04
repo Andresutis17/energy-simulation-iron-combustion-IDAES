@@ -24,7 +24,7 @@ def main():
     bed_dia = 6.5        # m 
     bed_height = 5       # m 
     particle_dia = 1.5e-3  # m 
-    T_op = 1073          # K 
+    T_op = 1173          # K 
     P_op = 1e5           # Pa 
     flow_mol_gas = 300.0    # mol/s 
     flow_mass_solid = 10.0  # kg/s 

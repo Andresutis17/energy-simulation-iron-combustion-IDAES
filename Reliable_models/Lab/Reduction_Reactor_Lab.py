@@ -45,7 +45,7 @@ IND = {
 # Lab reactor scale
 AREA_RATIO = (0.054 / IND["D"]) ** 2        
 LAB = {
-    "D": 0.054, "H": 1.0, "n_orifice": 5000,
+    "D": 0.054, "H": 0.90, "n_orifice": 2500,
     "gas_flow_mol": IND["gas_flow_mol"] * AREA_RATIO,      
     "solid_flow_mass": IND["solid_flow_mass"] * AREA_RATIO,  
 }
